@@ -3,9 +3,15 @@ window.AutoFlowNavbar = {
   init() {
     const toggle = document.querySelector("[data-nav-toggle]");
     const mobileNav = document.querySelector("[data-mobile-nav]");
+    const desktopLinks = document.querySelector("[data-desktop-nav-links]");
+    const mobileLinks = document.querySelector("[data-mobile-nav-links]");
 
     if (!toggle || !mobileNav) {
       return;
+    }
+
+    if (desktopLinks && mobileLinks) {
+      mobileLinks.innerHTML = desktopLinks.innerHTML;
     }
 
     const closeMenu = () => {

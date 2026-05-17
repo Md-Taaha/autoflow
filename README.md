@@ -47,7 +47,7 @@ project/
 
 - `index.html`: Main page shell. It loads shared components and section partials.
 - `css/style.css`: Global reset, variables, typography, buttons, and reusable utility styles.
-- `css/navbar.css`: Navbar and floating WhatsApp button styles.
+- `css/navbar.css`: Navbar and floating contact button styles.
 - `css/sections.css`: Styles for hero, content sections, cards, booking area, FAQ, and CTA.
 - `css/footer.css`: Footer-only styles.
 - `css/responsive.css`: All responsive layout rules in one place.
@@ -61,7 +61,7 @@ project/
 - `components/footer.html`: Shared footer.
 - `components/floating-contact.html`: Shared floating call-to-action button.
 - `components/sections/*.html`: Individual website sections. Each section can be edited independently.
-- `assets/icons/whatsapp.svg`: Extracted icon asset used by the floating button.
+- `assets/icons/whatsapp.svg`: Extracted icon asset used by the floating contact button.
 
 ## How To Edit Sections Later
 
