@@ -1,0 +1,56 @@
+/* Responsive rules live in one place for easier maintenance */
+@media (max-width: 900px) {
+  .pain-grid,
+  .founding-grid,
+  .agents-grid,
+  .process-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .roi-grid,
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .cal-times {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-micro {
+    line-height: 1.8;
+  }
+
+  .pricing-panel,
+  .booking-panel,
+  .booking-form-head,
+  .booking-form-body {
+    padding-left: 1.4rem;
+    padding-right: 1.4rem;
+  }
+
+  .cal-days {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cal-times {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wa-tooltip {
+    display: none;
+  }
+}
